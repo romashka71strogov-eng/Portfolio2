@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфолио дизайнера Романа Строгова: интерфейсы, айдентика, лендинги и полиграфия.">
+  <title>Роман Строгов — дизайнер интерфейсов и айдентики</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Шапка и навигационное меню ===== -->
+<header id="header" class="site-header">
+  <nav class="main-nav" aria-label="Основная навигация">
+    <a class="brand" href="#home" aria-label="На главную">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M9 22L16 8l7 14M12 17h8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>devportfolio</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuList" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="menu-list" id="menuList">
+      <li><a href="#home">Главная</a></li>
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#portfolio">Портфолио</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- ===== 1. Главная ===== -->
+<section id="home" class="hero">
+  <svg class="hero-pattern" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <pattern id="grid" width="160" height="160" patternUnits="userSpaceOnUse"><path d="M.5 160V.5H160" fill="none" stroke="currentColor" stroke-opacity=".12"/></pattern>
+      <pattern id="shapes" width="360" height="360" patternUnits="userSpaceOnUse">
+        <circle cx="60" cy="70" r="14" fill="none" stroke="var(--accent)" stroke-width="2"/>
+        <rect x="200" y="50" width="26" height="26" rx="4" fill="none" stroke="var(--accent)" stroke-width="2" transform="rotate(14 213 63)"/>
+        <path d="M120 200l16 28h-32z" fill="none" stroke="var(--accent)" stroke-width="2"/>
+        <path d="M280 220q14-24 28 0t28 0" fill="none" stroke="var(--accent)" stroke-width="2"/>
+        <text x="40" y="300" font-family="monospace" font-size="22" fill="var(--accent)">#7c3aed</text>
+        <text x="220" y="330" font-family="monospace" font-size="20" fill="var(--accent)">Aa</text>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#shapes)" opacity=".18"/>
+    <rect width="100%" height="100%" fill="url(#grid)" style="color:#111"/>
+  </svg>
+
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <h2 class="fade d1">Привет! 👋</h2>
+      <h1 class="fade d2">Я <span class="accent">Роман Строгов</span></h1>
+      <p class="hero-sub fade d3">Дизайнер интерфейсов и айдентики. Делаю понятные приложения, сайты и фирменные стили, в которых красиво и удобно.</p>
+      <div class="hero-actions fade d4">
+        <a class="btn btn-primary" href="#portfolio">Смотреть работы</a>
+        <a class="btn btn-ghost" href="#contact">Связаться со мной</a>
+      </div>
+    </div>
+
+    <figure class="hero-photo fade d3">
+      <img src="assets/img/workspace.jpg" width="1000" height="1000" alt="Рабочее место дизайнера: монитор с макетом, графический планшет, чашка кофе и образцы цветов">
+      <!-- адаптивная SVG-графика: масштабируется по ширине контейнера -->
+      <svg class="hero-badge" viewBox="0 0 120 120" role="img" aria-label="Значок: 5 лет в дизайне">
+        <circle cx="60" cy="60" r="58" fill="var(--accent)"/>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 5"/>
+        <text x="60" y="64" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">5+</text>
+        <text x="60" y="84" text-anchor="middle" font-size="12" fill="#fff">лет в UI/UX</text>
+      </svg>
+    </figure>
+  </div>
+
+  <div class="container hero-social">
+    <a href="mailto:example@mail.ru" aria-label="Почта"><svg viewBox="0 0 24 24" class="ico"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7l9 6 9-6"/></svg></a>
+    <a href="https://t.me/example" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24" class="ico"><path d="M21 5L2 12.5l5 2L9 21l3.5-4 5.5 4z"/><path d="M7 14.5L21 5"/></svg></a>
+    <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" aria-label="Behance"><svg viewBox="0 0 24 24" class="ico"><path d="M3 6h6a3 3 0 0 1 0 6H3zM3 12h7a3 3 0 0 1 0 6H3zM14 9h7M14.5 15a3 3 0 0 0 6 0 3 3 0 0 0-6 0h6"/></svg></a>
+  </div>
+</section>
+
+<!-- ===== 2. Обо мне ===== -->
+<section id="about" class="section">
+  <div class="container split">
+    <div class="split-title">
+      <h2>Обо мне</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="split-body">
+      <p class="lead">Меня зовут Роман, я дизайнер интерфейсов и фирменных стилей. Начал с оформления студенческих проектов и афиш, а потом понял, что больше всего люблю превращать сложные задачи в простые экраны. Я начинаю с разговора и наброска на бумаге, затем собираю прототип в Figma и проверяю его на реальных людях, прежде чем отдавать в разработку.</p>
+      <p class="lead">Мне важно, чтобы дизайн был не только красивым, но и работал: читался на маленьком экране, нагружал глаз минимально и помогал пользователю дойти до цели за пару касаний. Сейчас учусь в ГУАП, параллельно беру небольшие заказы на лендинги, айдентику и полиграфию.</p>
+
+      <ul class="skills" aria-label="Навыки">
+        <li>UI/UX</li><li>Figma</li><li>Брендинг</li><li>Типографика</li><li>Адаптивный дизайн</li><li>Adobe Illustrator</li><li>HTML/CSS</li>
+      </ul>
+
+      <div class="cards3">
+        <article class="mini-card">
+          <svg viewBox="0 0 48 48" class="mini-ico" aria-hidden="true"><rect x="12" y="5" width="24" height="38" rx="6"/><path d="M20 10h8M24 37v.01"/></svg>
+          <h3>Интерфейсы</h3><p>Мобильные приложения и веб-сервисы: от сценариев до UI-кита.</p>
+        </article>
+        <article class="mini-card">
+          <svg viewBox="0 0 48 48" class="mini-ico" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 7v34M7 24h34M13 13c8 6 14 6 22 0M13 35c8-6 14-6 22 0"/></svg>
+          <h3>Айдентика</h3><p>Логотип, цвета, шрифты и носители, собранные в единую систему.</p>
+        </article>
+        <article class="mini-card">
+          <svg viewBox="0 0 48 48" class="mini-ico" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="4"/><path d="M16 42h16M24 34v8M13 26l7-7 6 6 4-4 5 5"/></svg>
+          <h3>Лендинги</h3><p>Продающие одностраничники с адаптивной вёрсткой под любой экран.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. Портфолио (галерея CSS Grid) ===== -->
+<section id="portfolio" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>Портфолио</h2>
+      <div class="bar"></div>
+      <p class="muted">Пять избранных проектов. Нажмите на изображение, чтобы открыть его крупнее.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <figure class="work">
+        <button type="button" class="work-btn" data-full="assets/img/work-1.svg" data-title="Bloom — мобильный банк">
+          <img src="assets/img/work-1.svg" width="800" height="600" alt="Интерфейс мобильного банковского приложения Bloom">
+        </button>
+        <figcaption><span class="num">01</span><strong>Bloom</strong><span>Мобильное приложение · UI/UX</span></figcaption>
+      </figure>
+      <figure class="work">
+        <button type="button" class="work-btn" data-full="assets/img/work-2.svg" data-title="Зерно — айдентика кофейни">
+          <img src="assets/img/work-2.svg" width="800" height="600" alt="Фирменный стиль кофейни «Зерно»: логотип, визитка, меню, палитра">
+        </button>
+        <figcaption><span class="num">02</span><strong>Зерно</strong><span>Айдентика кофейни · брендинг</span></figcaption>
+      </figure>
+      <figure class="work">
+        <button type="button" class="work-btn" data-full="assets/img/work-3.svg" data-title="Nordly — лендинг одежды">
+          <img src="assets/img/work-3.svg" width="800" height="600" alt="Лендинг интернет-магазина одежды Nordly в окне браузера">
+        </button>
+        <figcaption><span class="num">03</span><strong>Nordly</strong><span>Лендинг магазина · веб-дизайн</span></figcaption>
+      </figure>
+      <figure class="work">
+        <button type="button" class="work-btn" data-full="assets/img/work-4.svg" data-title="Pulse Fest — афиша">
+          <img src="assets/img/work-4.svg" width="800" height="600" alt="Афиша фестиваля электронной музыки Pulse Fest">
+        </button>
+        <figcaption><span class="num">04</span><strong>Pulse Fest</strong><span>Афиша фестиваля · полиграфия</span></figcaption>
+      </figure>
+      <figure class="work">
+        <button type="button" class="work-btn" data-full="assets/img/work-5.svg" data-title="Kit UI — дизайн-система">
+          <img src="assets/img/work-5.svg" width="800" height="600" alt="Дизайн-система Kit UI: кнопки, поля, цвета, иконки">
+        </button>
+        <figcaption><span class="num">05</span><strong>Kit UI</strong><span>Дизайн-система · компоненты</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. Контакты и форма обратной связи ===== -->
+<section id="contact" class="section">
+  <div class="container split">
+    <div class="split-title">
+      <h2>Контакты</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="split-body">
+      <p class="lead">Есть проект или идея? Напишите, и я отвечу в течение дня.</p>
+      <form id="contactForm" class="form" novalidate>
+        <div class="field">
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+          <small class="err" id="nameErr" hidden>Введите имя</small>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="text" inputmode="email" placeholder="you@example.com" autocomplete="email" required>
+          <small class="err" id="emailErr" hidden>Адрес электронной почты должен содержать символ «@»</small>
+        </div>
+        <div class="field">
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="5" placeholder="Расскажите о задаче" required></textarea>
+          <small class="err" id="msgErr" hidden>Напишите сообщение</small>
+        </div>
+        <button class="btn btn-primary" type="submit">Отправить</button>
+        <p class="ok" id="formOk" hidden role="status">Спасибо! Сообщение отправлено, я скоро отвечу.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== Подвал ===== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h3>Роман Строгов</h3>
+      <p class="muted">Дизайнер интерфейсов и айдентики</p>
+      <div class="footer-links">
+        <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+        <a href="mailto:example@mail.ru">example@mail.ru</a>
+      </div>
+      <div class="socials">
+        <a href="https://t.me/example" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24" class="ico"><path d="M21 5L2 12.5l5 2L9 21l3.5-4 5.5 4z"/><path d="M7 14.5L21 5"/></svg></a>
+        <a href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" class="ico"><path d="M3 7h3c.5 4 2.5 7 5 7.5V7h3v4.2C16.5 10.6 18 8.5 18.5 7h3c-.6 3-2.4 5-3.8 5.8 1.5.6 3.4 2.4 4.3 5.2h-3.2c-.8-2-2.3-3.4-4.3-3.8V18h-1C6.5 18 3.4 13.5 3 7z"/></svg></a>
+        <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" aria-label="Behance"><svg viewBox="0 0 24 24" class="ico"><path d="M3 6h6a3 3 0 0 1 0 6H3zM3 12h7a3 3 0 0 1 0 6H3zM14 9h7M14.5 15a3 3 0 0 0 6 0 3 3 0 0 0-6 0h6"/></svg></a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Роман Строгов. Сайт создан в 2026 году.</p>
+  </div>
+</footer>
+
+<!-- Просмотр изображения -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Закрыть">×</button>
+  <img id="lbImg" alt="">
+  <p id="lbCap"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
